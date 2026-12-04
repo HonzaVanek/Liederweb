@@ -181,6 +181,7 @@ BOT_USER_AGENT_PARTS = (
     "ct-sender-poc",
     "dyonysosradar",
     "sitecarecrm-audit",
+    "metainspector",
 )
 
 BOT_REFERER_PARTS = (
