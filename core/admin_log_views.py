@@ -20,6 +20,13 @@ LOG_FILES = {
     "python.old": Path("/srv/log/python.log.1"),
     "nginx": Path("/srv/log/nginx.log"),
     "cron": Path("/srv/log/cron.log"),
+    "cron.1": Path("/srv/log/cron.log.1"),
+    "cron.2": Path("/srv/log/cron.log.2"),
+    "cron.3": Path("/srv/log/cron.log.3"),
+    "cron.4": Path("/srv/log/cron.log.4"),
+    "cron.5": Path("/srv/log/cron.log.5"),
+    "cron.6": Path("/srv/log/cron.log.6"),
+    "cron.7": Path("/srv/log/cron.log.7"),
     "security": Path("/srv/log/security.log"),
     "supervisord": Path("/srv/log/supervisord.log"),
 }

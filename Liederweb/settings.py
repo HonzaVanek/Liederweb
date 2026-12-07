@@ -89,7 +89,7 @@ if APP_ENV == "prod":
                 "class": "logging.handlers.RotatingFileHandler",
                 "filename": TRAFFIC_LOG_FILE,
                 "maxBytes": 1024 * 1024 * 5,
-                "backupCount": 5,
+                "backupCount": 2,
                 "formatter": "verbose",
                 "encoding": "utf-8",
             },
